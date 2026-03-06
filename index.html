@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Arecanut Stats</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+<div class="max-w-5xl mx-auto p-6">
+
+<h1 class="text-3xl font-bold mb-6">
+🌴 Arecanut Market Insights
+</h1>
+
+<div class="grid grid-cols-2 gap-4 mb-6">
+
+<div class="bg-white p-4 rounded shadow">
+<h2 class="text-sm text-gray-500">Current Price</h2>
+<p id="currentPrice" class="text-2xl font-bold"></p>
+</div>
+
+<div class="bg-white p-4 rounded shadow">
+<h2 class="text-sm text-gray-500">Predicted Next Month</h2>
+<p id="prediction" class="text-2xl font-bold"></p>
+</div>
+
+</div>
+
+<div class="bg-white p-6 rounded shadow mb-6">
+<h2 class="text-xl font-semibold mb-4">📈 Price Trend</h2>
+<canvas id="trendChart"></canvas>
+</div>
+
+<div class="bg-white p-6 rounded shadow mb-6">
+<h2 class="text-xl font-semibold mb-4">🧠 Crazy Insights</h2>
+<ul id="insights" class="list-disc pl-6 space-y-2"></ul>
+</div>
+
+<div class="bg-white p-6 rounded shadow">
+
+<h2 class="text-xl font-semibold mb-4">🔗 Share this page</h2>
+
+<input id="shareLink"
+class="w-full border p-2 rounded"
+readonly>
+
+<button onclick="copyLink()"
+class="mt-3 bg-green-600 text-white px-4 py-2 rounded">
+Copy Link
+</button>
+
+</div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
